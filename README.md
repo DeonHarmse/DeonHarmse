@@ -142,7 +142,7 @@ Data Structures & Algorithms · Object-Oriented Programming · Artificial Intell
 
 ---
 
-🎯 Current Focus
+## 🎯 Current Focus
 
 - Strengthening ML foundations (theory → implementation gap)
 - Expanding statistical modelling toolkit
